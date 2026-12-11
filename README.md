@@ -8,6 +8,12 @@ Dépôt public consacré à la préparation de *Mes écoles du souffle*, un réc
 
 **Manuscrit en reconstruction — 11 décembre 2026.** Les compilations et PDF intermédiaires ne constituent pas une version définitive ou validée par l'auteur. Les récits sont en cours de classement et les doublons en cours de vérification.
 
+## Un mot pour Béatrice
+
+Bonjour Béatrice,
+
+Je t'envoie ça. C'est le dépôt GitHub d'un livre en construction. Tu peux te promener dedans et ça t'aidera peut-être à comprendre à quoi sert un dépôt GitHub et comment il est organisé.
+
 ## Lire l'introduction
 
 **[Ouvrir l'introduction — version V01 acceptée le 12 décembre 2026](versions-validees/Introduction_Mes_ecoles_du_souffle_V01_2026-12-12.md)**
