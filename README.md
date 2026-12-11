@@ -8,6 +8,12 @@ Dépôt public consacré à la préparation de *Mes écoles du souffle*, un réc
 
 **Manuscrit en reconstruction — 11 décembre 2026.** Les compilations et PDF intermédiaires ne constituent pas une version définitive ou validée par l'auteur. Les récits sont en cours de classement et les doublons en cours de vérification.
 
+## Lire l'introduction
+
+**[Ouvrir l'introduction — version V01 acceptée le 12 décembre 2026](versions-validees/Introduction_Mes_ecoles_du_souffle_V01_2026-12-12.md)**
+
+Ce texte est une base de travail acceptée par l'auteur. Certains passages restent à compléter et les éléments scientifiques à vérifier.
+
 ## Documents
 
 - [Inventaire des sources et des anecdotes](sources/Inventaire_sources_Mes_ecoles_du_souffle.md) — repérage des passages dans les trois ensembles PDF.
