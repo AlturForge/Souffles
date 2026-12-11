@@ -1,2 +1,28 @@
-# Souffles
-livres sur le souffle 
+# Mes écoles du souffle
+
+**Alain Prior · AlturLab**
+
+Dépôt public consacré à la préparation de *Mes écoles du souffle*, un récit personnel sur le rebirth, les traditions respiratoires orientales et la médecine occidentale.
+
+## État éditorial
+
+**Manuscrit en reconstruction — 11 décembre 2026.** Les compilations et PDF intermédiaires ne constituent pas une version définitive ou validée par l'auteur. Les récits sont en cours de classement et les doublons en cours de vérification.
+
+## Documents
+
+- [Inventaire des sources et des anecdotes](sources/Inventaire_sources_Mes_ecoles_du_souffle.md) — repérage des passages dans les trois ensembles PDF.
+- `pdf-travail/` — emplacement prévu pour les épreuves PDF, à ajouter au dépôt.
+
+## Principe de reconstruction
+
+Chaque anecdote est un **bloc narratif indivisible** : identifier son début et sa fin, comparer les variantes, conserver les détails et déplacer le récit entier. Les blocs théoriques sont traités de la même façon. On assemble les blocs dans un ordre cohérent sans disperser leurs paragraphes ni réécrire la voix de l'auteur.
+
+## Organisation narrative envisagée
+
+1. **Premier souffle : le rebirth** — choisi pour ouvrir le récit, même si l'intérêt pour l'alchimie taoïste est antérieur d'environ vingt ans.
+2. Traditions orientales et alchimie taoïste.
+3. Le souffle dans la médecine occidentale.
+
+Cette organisation est provisoire. Les corrections orales du 11 décembre restent à intégrer aux textes, après reconstitution des blocs.
+
+**Licence :** publication sous Creative Commons prévue ; variante précise encore à choisir. Ne pas présumer qu'une licence particulière a déjà été accordée.
