@@ -4,7 +4,7 @@
 
 ## Introduction — Pourquoi je suis allé chercher ailleurs
 
-### À l'o⁴rigine de mon cheminement : vingt années sans solution proposée
+### À l'origine de mon cheminement : vingt années sans solution proposée
 
 À partir de dix-huit ans, j'avais un système nerveux à reconstruire après m'être cassé la colonne vertébrale avec une lésion de la moelle épinière.
 
