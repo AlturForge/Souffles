@@ -1,0 +1,23 @@
+{
+ "id": "05R",
+ "format": "roman",
+ "titre": "Le vieux pêcheur",
+ "titre_hanzi": "老渔夫",
+ "hanzi": [
+  "每天早上，老渔夫都下到河边。他把渔网撒进清澈的水里。今天，他只捕到一条金色的小鱼。小鱼对他说：「把我放回河里，我给你带来运气。」",
+  "渔夫笑着把它放了。第二天，他的网里满是闪亮的鱼。"
+ ],
+ "traduction": [
+  "Chaque matin, le vieux pêcheur descend à la rivière. Il lance son filet dans l'eau claire. Aujourd'hui, il ne prend qu'un petit poisson doré. Le poisson lui dit : « Rends-moi à la rivière, je te donnerai la chance. »",
+  "Le pêcheur sourit et le libère. Le lendemain, son filet est plein de poissons brillants."
+ ],
+ "fiche": [
+  {"hanzi": "渔夫", "pinyin": "yúfū", "fr": "pêcheur"},
+  {"hanzi": "渔网", "pinyin": "yúwǎng", "fr": "filet de pêche"},
+  {"hanzi": "清澈", "pinyin": "qīngchè", "fr": "clair (eau)"},
+  {"hanzi": "金色", "pinyin": "jīnsè", "fr": "doré"},
+  {"hanzi": "放", "pinyin": "fàng", "fr": "relâcher, libérer"},
+  {"hanzi": "运气", "pinyin": "yùnqi", "fr": "chance"},
+  {"hanzi": "闪亮", "pinyin": "shǎnliàng", "fr": "brillant"}
+ ]
+}
