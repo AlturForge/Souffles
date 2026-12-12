@@ -1,0 +1,1088 @@
+{
+ "format": "roman-pinyin",
+ "titre": "Le Retour du Dragon — édition simplifiée pour étudiants (27 histoires)",
+ "titre_hanzi": "龙回来了",
+ "marque": "AlturLab",
+ "fiches_fr_mode": "page",
+ "fiche_fr_max": 40,
+ "fiches_zh_mode": "page",
+ "fiches_zh_sort": "ordre",
+ "fiches_fr_sort": "ordre",
+ "fiche_zh_max": 40,
+ "vocab_auto": true,
+ "drop_prefix": 2,
+ "fiches_fr_filter_freq": false,
+ "fiches_fr_annexe": true,
+ "hanzi": [
+  "龙回来了",
+  "AlturLab · 文本双语 中文 – Français",
+  "第一章 龙的九似",
+  "在中国的传统里，龙有九似。它的头像骆驼，角像鹿。眼睛像兔子，耳朵像牛。身体像蛇，肚子像蜥蜴。爪子像老鹰，脚掌像老虎。古人不是在描写一只真的动物。他们把很多动物的特点放在一起。所以，龙是一个合作出来的动物。",
+  "第二章 扬子鳄",
+  "在中国，有一种真的动物很像龙。它叫扬子鳄。它生活在长江边的河里。它很长，有黑色的皮肤。它安静地躺在水里，像一块木头。它的眼睛很大，嘴巴很长。古人看见它，也许想：这是小龙！今天，扬子鳄很少了。中国保护它。",
+  "第三章 龙骨",
+  "很久以前，中国人在地下发现大骨头。他们不知道恐龙。所以他们叫这些骨头龙骨。医生用龙骨做药。他们觉得龙骨很有力量。其实，龙骨常常是恐龙的骨头。有时也是大象的古代亲戚的骨头。科学回答了这个问题：地下没有龙，只有很老的动物。",
+  "第四章 恐龙",
+  "恐龙这个名字很有意思。恐是害怕，龙是龙。所以恐龙就是可怕的龙。恐龙生活在很久很久以前，比人早很多很多。科学家挖出恐龙的骨头，把它们放在博物馆里。孩子们看见大骨头，都说：看，大龙！恐龙不是中国龙，而是中文借给它一个龙字。",
+  "第五章 蛇变成龙",
+  "很多专家认为，龙最早是一条大蛇。在古代，每个部落有一个动物图腾。部落联合的时候，图腾也联合。蛇的身体加上鹿的角。再加上鹰的爪子和鱼的尾巴。最后，图腾变成了龙。所以龙是很多部落的一张合作画。",
+  "第六章 生肖龙",
+  "中国的生肖有十二个动物。龙是里面唯一不真实的动物。为什么呢？因为它太重要了。很多父母希望孩子在龙年出生。龙年的孩子多，学校里龙年的班最大。属龙的人常常很骄傲。他们说：我是龙！",
+  "第七章 龙和皇帝",
+  "在古代，皇帝最喜欢龙。皇帝的衣服上有很多龙，叫做龙袍。皇帝的椅子叫龙椅，皇帝的脸叫龙颜。只有皇帝可以用五个爪子的龙。官员可以用三个或四个爪子的龙。如果一个人随便使用龙，他就有大问题。很简单：龙是皇帝的标志。",
+  "第八章 画龙点睛",
+  "张僧繇是很会画画的人。他在庙的墙上画了四条龙，但是没有画眼睛。大家问：为什么没有眼睛？他说：画了眼睛，龙就会飞走。大家不信，请他画眼睛。他给两条龙画了眼睛。突然，天上打雷，那两条龙飞走了！今天，画龙点睛是说：最后的一笔最重要。",
+  "第九章 叶公好龙",
+  "叶公非常喜欢龙。他的家里到处都是龙：墙上有龙，杯子上也有龙。天上的真龙听说了，很感动。真龙来拜访他，从窗户看进来。叶公一看见真龙，吓得跑走了！所以叶公好龙是说：有人嘴上说喜欢，其实心里害怕。",
+  "第十章 屠龙之技",
+  "有一个人去学杀龙的技术。他学了三年，用光了家里的钱。学完以后，他去哪里找龙呢？世界上没有有龙，所以他的技术没有用。庄子用这个故事告诉我们：学东西要看有没有用处。",
+  "第十一章 龙生九子",
+  "人们说：龙有九个儿子，九个儿子都不一样。一个喜欢音乐，一个喜欢看书。一个喜欢背着很重的东西，一个喜欢看远方。为什么它们不一样？因为它们的妈妈不同！这个故事很老。人们用它说：孩子们都不一样，很正常。",
+  "第十二章 望子成龙",
+  "中国的父母常对孩子说：好好学习！他们希望孩子子变成龙。望子成龙就是这个意思：父母盼望儿子成功。成龙不是真的变成一条龙。而是变成很成功功的人。",
+  "第十三章 鲤鱼跳龙门",
+  "从前，河里有很多鲤鱼。它们想去龙门上面的河。龙门很高，水流很快。很多鲤鱼跳，都掉下来了。一条小鲤鱼不停地练习。最后，它跳过了龙门！传说它变成了龙。鲤鱼跳龙门是说：努力的人可以成功。",
+  "第十四章 白龙鱼服",
+  "白龙想去看看人间。但是他太大了，怎么办？他变成一条鱼，游进河里。一个渔夫看见大鱼，一箭射中了他的眼睛。白龙疼得回天上告状。天帝说：你变成鱼，渔夫当然射鱼。这不能怪他。白龙鱼服是说：大人物穿普通衣服，别人不认识，很正常。",
+  "第十五章 会喷火的龙",
+  "小明问爸爸：龙为什么会喷火？爸爸说：因为它不吃蔬菜。小明说：那我也不吃蔬菜了！妈妈说：你先学会飞，再喷火。",
+  "第十六章 龙的餐厅",
+  "一条龙去餐厅。服务员问：您想吃什么？龙说：我不吃人了，请给我来一盘辣的东西。服务员拿来了四川菜。龙吃了一口，眼睛都是眼泪：比火还厉害！",
+  "第十七章 现代龙",
+  "一条年轻的龙去纽约找工作。面试的人问：你会什么龙说：我会飞，会喷火。面试的人说：对不起，我们只需要会用电脑的人。龙回家学习电脑。现在它在家工作，很快乐。",
+  "第十八章 天气预报",
+  "下雨了。小明看着电视说：今天的天气预报错了。爸爸问：为什么？他们没说今天有龙在喷水！中国人的老话说：龙王下雨。",
+  "第十九章 龙看医生",
+  "一条龙去看医生。医生问：你哪里不舒服？龙说：我一喷火，牙就疼。医生说：那你少吃辣的东西。龙小声说：其实，我从来没有喷过火。医生说：恭喜你，你是一条很健康的传说。",
+  "第二十章 猜谜语一",
+  "它比蛇长，比鸟飞得高。它没有翅膀，但是它会飞。农民看见云，就想到它。它是什么？答案：龙。",
+  "第二十一章 猜谜语二",
+  "这是一个字谜。这个字只有五笔。它是一种天上的动物。它是所有动物里最怕的：它会飞，会下雨，会保护皇帝。是什么字？答案：龙。",
+  "第二十二章 猜谜语三",
+  "有一种龙，它很大，但是死了很久很久。它的骨头在地下睡觉，睡了七千万年。孩子们在博物馆看见它，都说：大龙！它是哪种龙？答案：恐龙。",
+  "第二十三章 东海龙王",
+  "传说东海里住着龙王。他的家在水下，是一座凉爽的水晶宫。龙王管雨。天气太干的时候，人们去庙里求他。他有很多士兵：虾兵和蟹将帮他看守大门。这是传说，不是科学。但是这个传说已经有两千年了。",
+  "第二十四章 龙女报恩",
+  "一个书生在河边救了一条小鱼。原来，这条小鱼是龙王的女儿。龙女很感谢他，请他去水晶宫做客。她送给他一颗宝珠。书生说：我不要宝珠，我只想再看见你。龙女笑了。好心有好报。",
+  "第二十五章 龙王降雨",
+  "有一年，很久不下雨。田里的稻子都快死了。全村人去龙王庙求雨。他们带水果，磕头。第三天，天黑了，下大雨！全村人高兴地喊：龙王来了！是龙王吗？也许只是一场夏季的雨。传说和天气，都在天上。",
+  "第二十六章 小明遇见龙",
+  "小明在公园看书，看见一条小绿龙在哭。你为什么哭？小明问。小绿龙说：我考试没考好，爸爸说我给龙丢脸。小明说：我的数学也没考好。我们都很正常。小绿龙笑了。他们一起吃冰淇淋。你是第二个不怕我的人。",
+  "第二十七章 哪吒和小白龙",
+  "哪吒是一个勇敢的孩子。小白龙是东海龙王的三儿子。有一天，小白龙在海里做了坏事。哪吒去海边找他，对他说：你可以很强，但是你不可以做坏事。小白龙低下头，说：对不起。从此，他们成了好朋友。"
+ ],
+ "traduction": [
+  "Le Retour du Dragon",
+  "AlturLab · Textes bilingues 中文 – Français",
+  "Histoire 1 · Les neuf ressemblances du dragon",
+  "Dans la tradition chinoise, le dragon a neuf ressemblances : tête de chameau, cornes de cerf, yeux de lapin, oreilles de bœuf, corps de serpent, ventre de lézard, serres d'aigle, pattes de tigre. Les Anciens ne décrivaient pas un animal réel : ils ont réuni les traits de beaucoup d'animaux. Le dragon est donc un animal né de la coopération.",
+  "Histoire 2 · L'alligator de Chine",
+  "En Chine, il existe un animal réel qui ressemble beaucoup au dragon : l'alligator de Chine (yangzi'e). Il vit dans les rivières près du Yangtsé. Long, à la peau noire, il reste immobile dans l'eau comme une bûche. Ses grands yeux, sa langue gueule... Les Anciens qui le voyaient ont peut-être pensé : voilà un petit dragon ! Aujourd'hui il est très rare : la Chine le protège.",
+  "Histoire 3 · Les « os de dragon »",
+  "Il y a très longtemps, des Chinois ont trouvé de gros os sous terre. Ne connaissant pas les dinosaures, ils les ont appelés « os de dragon ». Les médecins en faisaient des remèdes : pour eux, les os de dragon étaient pleins de force. En réalité, ces os étaient souvent ceux de dinosaures, parfois d’anciens cousins des éléphants. La science a répondu à la question : il n’y a pas de dragon sous terre, seulement de très vieux animaux.",
+  "Histoire 4 · Les « dragons terribles »",
+  "Le mot chinois pour « dinosaure » est amusant : 恐 kong = la peur, 龙 long = le dragon. Un dinosaure est donc littéralement un « dragon effrayant ». Les dinosaures ont vécu il y a très très longtemps, bien avant l'homme. Les scientifiques sortent leurs os de la terre et les exposent dans les musées. Les enfants, devant ces grands os, disent : regarde, un grand dragon ! Le dinosaure n'est pas le dragon chinois, mais le chinois lui a prêté le caractère 龙.",
+  "Histoire 5 · Du serpent au dragon",
+  "Beaucoup d'experts pensent que le dragon était au départ un grand serpent. Dans l'Antiquité, chaque tribu avait un animal-totem. Quand les tribus s'unissaient, leurs totems s'unissaient aussi. Au corps du serpent, on a ajouté les cornes du cerf, puis les serres de l'aigle et la queue du poisson. À la fin, le totem est devenu le dragon : une image coopérative de beaucoup de tribus.",
+  "Histoire 6 · Le dragon du zodiaque",
+  "Le zodiaque chinois compte douze animaux, et le dragon est le seul qui n'existe pas. Pourquoi ? Parce qu'il est trop important ! Beaucoup de parents souhaitent un enfant né l'année du dragon : les classes de l'année du dragon sont les plus chargées. Les personnes nées sous ce signe en sont souvent fières : « Moi, je suis un dragon ! »",
+  "Histoire 7 · Le dragon et l'empereur",
+  "Dans l'ancienne Chine, l'empereur aimait par-dessus tout le dragon. Sa robe en était couverte : la « robe au dragon » (longpao). Sa chaise était le « trône du dragon », son visage la « face du dragon ». Seul l'empereur pouvait utiliser le dragon à cinq griffes ; les hauts fonctionnaires avaient droit à trois ou quatre griffes. Quiconque utilisait le dragon sans permission s'attirait de gros ennuis. En résumé : le dragon était l'emblème de l'empereur.",
+  "Histoire 8 · Peindre le dragon et percer ses yeux",
+  "Zhang Sengyou était un peintre hors pair. Sur le mur d'un temple, il peignit quatre dragons, mais sans leurs yeux. Pourquoi pas d’yeux ?, demanda la foule. — Si je peins les yeux, les dragons s’envoleront. Personne ne le crut ; on insista. Il donna des yeux à deux dragons. Soudain le tonnerre gronda : les deux dragons s’envolèrent ! Sur le mur restèrent les deux autres, aveugles. Aujourd’hui, « peindre le dragon et percer ses yeux » signifie : le coup de pinceau final est celui qui donne vie à l’ensemble.",
+  "Histoire 9 · Monsieur Ye aime les dragons",
+  "Monsieur Ye adorait les dragons : chez lui, il y en avait partout, sur les murs, sur les tasses. Le vrai dragon du ciel, ému, apprit la nouvelle et vint lui rendre visite, regardant par la fenêtre. Dès que Monsieur Ye vit le vrai dragon, il s’enfuit, mort de peur ! « Monsieur Ye aime les dragons » décrit ceux qui disent aimer une chose, mais ont peur quand elle se présente vraiment.",
+  "Histoire 10 · L'art de tuer les dragons",
+  "Un homme parti apprendre l'art de tuer les dragons. Il étudia trois ans et dépensa tout l'argent de sa famille. Ses études finies... où trouver un dragon ? Il n'y a pas de dragons au monde : son art ne servit à rien. Zhuangzi nous dit avec cette histoire : avant d'apprendre, regardez si c'est utile.",
+  "Histoire 11 · Le dragon a neuf fils",
+  "On dit que le dragon a neuf fils, et que les neuf sont différents. L'un aime la musique, l'autre la lecture ; l'un porte de lourdes charges, l'autre regarde au loin. Pourquoi tant de différences ? Parce que leurs mères n'étaient pas les mêmes ! Cette très vieille histoire sert à dire : il est normal que les enfants ne se ressemblent pas.",
+  "Histoire 12 · Voir son fils devenir dragon",
+  "Les parents chinois répètent à leurs enfants : étudie bien ! Ils espèrent les voir devenir des dragons. « Voir son fils devenir dragon » signifie exactement cela : espérer la réussite de son enfant. Devenir dragon n'est pas se transformer en serpent légendaire, mais devenir quelqu'un qui réussit.",
+  "Histoire 13 · La carpe saute la porte du dragon",
+  "Autrefois, la rivière était pleine de carpes. Elles voulaient rejoindre le cours d'eau au-dessus de la porte du Dragon, haut perchée, où le courant est rapide. Beaucoup de carpes sautèrent... et retombèrent. Une petite carpe s'entraînait sans relâche. À la fin, elle franchit la porte ! La légende dit qu'elle devint un dragon. « La carpe saute la porte du dragon » : qui s'efforce finit par réussir — comme à l'examen !",
+  "Histoire 14 · Le dragon blanc en habit de poisson",
+  "Le dragon blanc voulait visiter le monde des hommes. Mais il était trop grand — comment faire ? Il se changea en poisson et nagea dans la rivière. Un pêcheur aperçut le gros poisson et le blessa d'une flèche à l'œil. Le dragon, souffrant, monta se plaindre au Ciel. L'Empereur du Ciel répondit : devenu poisson, tu as été pêché comme un poisson — le pêcheur n'y est pour rien. « Le dragon blanc en habit de poisson » : quand un grand personnage s'habille en simple mortel, il ne faut pas s'offusquer qu'on ne le reconnaisse pas.",
+  "Histoire 15 · Le dragon qui crache du feu",
+  "Xiaoming demande à son papa : pourquoi les dragons crachent-ils du feu ? — Parce qu'ils ne mangent pas de légumes. — Alors moi non plus, je ne mangerai plus de légumes ! — Apprends d'abord à voler, dit maman, et crache du feu ensuite.",
+  "Histoire 16 · Le restaurant du dragon",
+  "Un dragon entre au restaurant. — Que désirez-vous ? — Je ne mange plus d'hommes, apporte-moi plutôt un plat épicé. Le serveur apporte un plat du Sichuan. Le dragon goûte, les larmes aux yeux : c'est plus fort que le feu !",
+  "Histoire 17 · Le dragon moderne",
+  "Un jeune dragon part chercher du travail à New York. — Que savez-vous faire ? — Je sais voler et cracher du feu. — Désolé, il nous faut quelqu'un qui sache utiliser un ordinateur. Le dragon rentre apprendre l'informatique. Aujourd'hui il travaille de chez lui, et il est heureux.",
+  "Histoire 18 · Le bulletin météo",
+  "Il pleut. Xiaoming, devant la télé, annonce : le bulletin météo s'est trompé aujourd'hui. — Pourquoi ? — Ils n'ont pas dit qu'un dragon arroserait la ville ! Une vieille plaisanterie chinoise : c'est le roi-dragon qui fait la pluie.",
+  "Histoire 19 · Le dragon chez le docteur",
+  "Un dragon consulte. — Où avez-vous mal ? — Dès que je crache du feu, mes dents me font mal. — Alors mangez moins épicé. Le dragon murmure : en vérité, je n'ai jamais craché de feu. — Félicitations : vous êtes une légende en très bonne santé.",
+  "Histoire 20 · Devinette n° 1",
+  "Il est plus long qu'un serpent et vole plus haut qu'un oiseau. Il n'a pas d'ailes, et pourtant il vole. Quand le paysan voit les nuages, il pense à lui. Qui est-ce ? Réponse : le dragon.",
+  "Histoire 21 · Devinette n° 2",
+  "Voici une charade. Ce caractère n'a que cinq traits. C'est un animal du ciel. C'est aussi le plus occupé des animaux : il vole, il fait la pluie, il protège l'empereur. Quel est ce caractère ? Réponse : 龙 (lóng, le dragon) — cinq traits, un seul mot pour tout un monde.",
+  "Histoire 22 · Devinette n° 3",
+  "Il existe un dragon très grand... mais mort depuis très très longtemps. Ses os dorment sous terre depuis soixante-dix millions d'années. Les enfants le voient au musée et disent : un grand dragon ! De quel dragon s'agit-il ? Réponse : le dinosaure, le « dragon effrayant » — retour à la première page de ce livre !",
+  "Histoire 23 · Le roi-dragon de la mer de l’Est",
+  "La légende dit que la mer de l'Est abrite le roi-dragon. Sa demeure, sous l'eau, est un palais de cristal. C'est lui qui gouverne la pluie : quand le temps est trop sec, on va le supplier au temple. Son armée est bien étrange : des soldats-crevettes et des généraux-crabes montent la garde. Ce n'est pas de la science, c'est une légende — mais elle raconte depuis deux mille ans.",
+  "Histoire 24 · La fille-dragon reconnaissante",
+  "Un lettré sauva d'une rivière un petit poisson. Ce poisson était en réalité la fille du roi-dragon. Pour le remercier, elle l'invita dans le palais de cristal et lui offrit une perle précieuse. Le lettré répondit : je ne veux pas de perle, je veux seulement te revoir. La fille-dragon sourit : une bonne action trouve toujours sa récompense.",
+  "Histoire 25 · Le roi-dragon fait pleuvoir",
+  "Une année, il ne plut pas pendant des semaines : le riz des champs allait mourir. Tout le village alla prier au temple du roi-dragon, avec des fruits, en se prosternant. Le troisième jour, le ciel s'assombrit : la pluie tomba ! Le village cria de joie : le roi-dragon est venu ! Éait-ce vraiment lui ? C'était peut-être simplement une averse d'été. La légende et la météo, toutes deux, habitent le ciel.",
+  "Histoire 26 · Xiaoming rencontre un dragon",
+  "Dans un parc, Xiaoming lit un livre — et voit un petit dragon vert qui pleure. — Pourquoi pleures-tu ? — J'ai raté mon examen, dit le petit dragon ; papa dit que je déshonore les dragons. — Mon contrôle de maths était raté aussi, dit Xiaoming. Nous sommes très normaux. Le petit dragon sourit. Ils mangent une glace ensemble. — Tu es le premier humain qui n'a pas peur de moi. — Et toi, le premier dragon qui m'invite à la glace.",
+  "Histoire 27 · Nezha et le petit dragon blanc",
+  "Nezha est un enfant courageux. Le petit dragon blanc est le troisième fils du roi-dragon de la mer de l'Est. Un jour, le petit dragon fit une vilaine chose en mer. Nezha vint le trouver au bord de l'eau : tu peux être très fort, mais tu n'as pas le droit d'être méchant. Le petit dragon baissa la tête : pardon. Depuis ce jour, ils sont devenus les meilleurs amis du monde."
+ ],
+ "annexe": {
+  "titre": "词汇表 · Vocabulaire",
+  "intro": "Mots des vingt-sept histoires, dans l'ordre d'apparition, puis vocabulaire courant relevé automatiquement.",
+  "categories": [
+   {
+    "symbole": "◆",
+    "titre": "◆ Vocabulaire récurrent · 词汇 (les mots qui reviennent)",
+    "entries": [
+     {
+      "hanzi": "角",
+      "pinyin": "jiǎo",
+      "fr": "la corne (class. 只)",
+      "mini": "la corne (class. 只)"
+     },
+     {
+      "hanzi": "爪子",
+      "pinyin": "zhuǎzi",
+      "fr": "la griffe",
+      "mini": "la griffe"
+     },
+     {
+      "hanzi": "古人",
+      "pinyin": "gǔrén",
+      "fr": "les Anciens",
+      "mini": "les Anciens"
+     },
+     {
+      "hanzi": "也许",
+      "pinyin": "yěxǔ",
+      "fr": "peut-être",
+      "mini": "peut-être"
+     },
+     {
+      "hanzi": "保护",
+      "pinyin": "bǎohù",
+      "fr": "protéger",
+      "mini": "protéger"
+     },
+     {
+      "hanzi": "地下",
+      "pinyin": "dìxià",
+      "fr": "sous terre",
+      "mini": "sous terre"
+     },
+     {
+      "hanzi": "恐",
+      "pinyin": "kong",
+      "fr": "avoir peur",
+      "mini": "avoir peur"
+     },
+     {
+      "hanzi": "龙",
+      "pinyin": "long",
+      "fr": "dragon",
+      "mini": "dragon"
+     },
+     {
+      "hanzi": "害怕",
+      "pinyin": "hàipà",
+      "fr": "avoir peur",
+      "mini": "avoir peur"
+     },
+     {
+      "hanzi": "博物馆",
+      "pinyin": "bówùguǎn",
+      "fr": "le musée",
+      "mini": "le musée"
+     },
+     {
+      "hanzi": "部落",
+      "pinyin": "bùluò",
+      "fr": "la tribu",
+      "mini": "la tribu"
+     },
+     {
+      "hanzi": "图腾",
+      "pinyin": "túténg",
+      "fr": "le totem",
+      "mini": "le totem"
+     },
+     {
+      "hanzi": "联合",
+      "pinyin": "liánhé",
+      "fr": "unir (s')",
+      "mini": "unir (s')"
+     },
+     {
+      "hanzi": "变成",
+      "pinyin": "biànchéng",
+      "fr": "devenir / se transformer en",
+      "mini": "devenir / se transformer en"
+     },
+     {
+      "hanzi": "希望",
+      "pinyin": "xīwàng",
+      "fr": "espérer",
+      "mini": "espérer"
+     },
+     {
+      "hanzi": "皇帝",
+      "pinyin": "huángdì",
+      "fr": "l'empereur",
+      "mini": "l'empereur"
+     },
+     {
+      "hanzi": "庙",
+      "pinyin": "miào",
+      "fr": "le temple",
+      "mini": "le temple"
+     },
+     {
+      "hanzi": "墙",
+      "pinyin": "qiáng",
+      "fr": "le mur",
+      "mini": "le mur"
+     },
+     {
+      "hanzi": "技术",
+      "pinyin": "jìshù",
+      "fr": "la technique, l'art",
+      "mini": "la technique, l'art"
+     },
+     {
+      "hanzi": "重",
+      "pinyin": "zhòng",
+      "fr": "lourd",
+      "mini": "lourd"
+     },
+     {
+      "hanzi": "正常",
+      "pinyin": "zhèngcháng",
+      "fr": "normal",
+      "mini": "normal"
+     },
+     {
+      "hanzi": "成功",
+      "pinyin": "chénggōng",
+      "fr": "réussir / le succès",
+      "mini": "réussir / le succès"
+     },
+     {
+      "hanzi": "鲤鱼",
+      "pinyin": "lǐ yú",
+      "fr": "la carpe",
+      "mini": "la carpe"
+     },
+     {
+      "hanzi": "传说",
+      "pinyin": "chuánshuō",
+      "fr": "la légende / on raconte",
+      "mini": "la légende / on raconte"
+     },
+     {
+      "hanzi": "渔夫",
+      "pinyin": "yúfū",
+      "fr": "le pêcheur",
+      "mini": "le pêcheur"
+     },
+     {
+      "hanzi": "射",
+      "pinyin": "shè",
+      "fr": "tirer (flèche)",
+      "mini": "tirer (flèche)"
+     },
+     {
+      "hanzi": "会",
+      "pinyin": "huì",
+      "fr": "savoir / pouvoir (acquis)",
+      "mini": "savoir / pouvoir (acquis)"
+     },
+     {
+      "hanzi": "喷火",
+      "pinyin": "pēn huǒ",
+      "fr": "cracher du feu",
+      "mini": "cracher du feu"
+     },
+     {
+      "hanzi": "喷",
+      "pinyin": "pēn",
+      "fr": "cracher / jaillir",
+      "mini": "cracher / jaillir"
+     },
+     {
+      "hanzi": "蔬菜",
+      "pinyin": "shūcài",
+      "fr": "les légumes",
+      "mini": "les légumes"
+     },
+     {
+      "hanzi": "飞",
+      "pinyin": "fēi",
+      "fr": "voler",
+      "mini": "voler"
+     },
+     {
+      "hanzi": "服务员",
+      "pinyin": "fúwùyuán",
+      "fr": "le serveur",
+      "mini": "le serveur"
+     },
+     {
+      "hanzi": "辣",
+      "pinyin": "là",
+      "fr": "épicé",
+      "mini": "épicé"
+     },
+     {
+      "hanzi": "面试",
+      "pinyin": "miànshì",
+      "fr": "l'entretien d'embauche",
+      "mini": "l'entretien d'embauche"
+     },
+     {
+      "hanzi": "电脑",
+      "pinyin": "diànnǎo",
+      "fr": "l'ordinateur",
+      "mini": "l'ordinateur"
+     },
+     {
+      "hanzi": "在",
+      "pinyin": "zài",
+      "fr": "être en train de : 有龙在喷水",
+      "mini": "être en train de : 有龙在喷水"
+     },
+     {
+      "hanzi": "龙王",
+      "pinyin": "lóngwáng",
+      "fr": "le roi-dragon",
+      "mini": "le roi-dragon"
+     },
+     {
+      "hanzi": "疼",
+      "pinyin": "téng",
+      "fr": "avoir mal",
+      "mini": "avoir mal"
+     },
+     {
+      "hanzi": "它",
+      "pinyin": "tā",
+      "fr": "il/elle",
+      "mini": "il/elle"
+     },
+     {
+      "hanzi": "比",
+      "pinyin": "bǐ",
+      "fr": "comparer / que (comparaison)",
+      "mini": "comparer / que (comparaison)"
+     },
+     {
+      "hanzi": "蛇",
+      "pinyin": "shé",
+      "fr": "serpent",
+      "mini": "serpent"
+     },
+     {
+      "hanzi": "长",
+      "pinyin": "cháng",
+      "fr": "long",
+      "mini": "long"
+     },
+     {
+      "hanzi": "得",
+      "pinyin": "de",
+      "fr": "(particule pour le complément de degré)",
+      "mini": "(particule pour le complément de degré)"
+     },
+     {
+      "hanzi": "高",
+      "pinyin": "gāo",
+      "fr": "haut",
+      "mini": "haut"
+     },
+     {
+      "hanzi": "没有",
+      "pinyin": "méi yǒu",
+      "fr": "ne pas avoir",
+      "mini": "ne pas avoir"
+     },
+     {
+      "hanzi": "但",
+      "pinyin": "dàn",
+      "fr": "mais",
+      "mini": "mais"
+     },
+     {
+      "hanzi": "看见",
+      "pinyin": "kàn jiàn",
+      "fr": "voir",
+      "mini": "voir"
+     },
+     {
+      "hanzi": "字",
+      "pinyin": "zì",
+      "fr": "caractère",
+      "mini": "caractère"
+     },
+     {
+      "hanzi": "只有",
+      "pinyin": "zhǐyǒu",
+      "fr": "seulement",
+      "mini": "seulement"
+     },
+     {
+      "hanzi": "五",
+      "pinyin": "wǔ",
+      "fr": "cinq",
+      "mini": "cinq"
+     },
+     {
+      "hanzi": "笔",
+      "pinyin": "bǐ",
+      "fr": "trait (d'un caractère)",
+      "mini": "trait (d'un caractère)"
+     },
+     {
+      "hanzi": "一种",
+      "pinyin": "yī zhǒng",
+      "fr": "un type de",
+      "mini": "un type de"
+     },
+     {
+      "hanzi": "天上",
+      "pinyin": "tiānshàng",
+      "fr": "dans le ciel",
+      "mini": "dans le ciel"
+     },
+     {
+      "hanzi": "动物",
+      "pinyin": "dòngwù",
+      "fr": "animal",
+      "mini": "animal"
+     },
+     {
+      "hanzi": "最",
+      "pinyin": "zuì",
+      "fr": "le plus",
+      "mini": "le plus"
+     },
+     {
+      "hanzi": "种",
+      "pinyin": "zhǒng",
+      "fr": "sorte / espèce (class.)",
+      "mini": "sorte / espèce (class.)"
+     },
+     {
+      "hanzi": "骨头",
+      "pinyin": "gǔ tou",
+      "fr": "os",
+      "mini": "os"
+     },
+     {
+      "hanzi": "死",
+      "pinyin": "sǐ",
+      "fr": "mourir",
+      "mini": "mourir"
+     },
+     {
+      "hanzi": "睡",
+      "pinyin": "shuì",
+      "fr": "dormir",
+      "mini": "dormir"
+     },
+     {
+      "hanzi": "水晶",
+      "pinyin": "shuǐjīng",
+      "fr": "le cristal",
+      "mini": "le cristal"
+     },
+     {
+      "hanzi": "求",
+      "pinyin": "qiú",
+      "fr": "supplier / demander",
+      "mini": "supplier / demander"
+     },
+     {
+      "hanzi": "书生",
+      "pinyin": "shūshēng",
+      "fr": "le lettré / l'étudiant",
+      "mini": "le lettré / l'étudiant"
+     },
+     {
+      "hanzi": "宝珠",
+      "pinyin": "bǎozhū",
+      "fr": "la perle précieuse",
+      "mini": "la perle précieuse"
+     },
+     {
+      "hanzi": "报",
+      "pinyin": "bào",
+      "fr": "la récompense / rendre (en échange)",
+      "mini": "la récompense / rendre (en échange)"
+     },
+     {
+      "hanzi": "村",
+      "pinyin": "cūn",
+      "fr": "le village",
+      "mini": "le village"
+     },
+     {
+      "hanzi": "坏事",
+      "pinyin": "huàishì",
+      "fr": "une mauvaise action",
+      "mini": "une mauvaise action"
+     },
+     {
+      "hanzi": "对不起",
+      "pinyin": "duìbùqǐ",
+      "fr": "pardon",
+      "mini": "pardon"
+     },
+     {
+      "hanzi": "很久",
+      "pinyin": "hěn jiǔ",
+      "fr": "très longtemps",
+      "mini": "très longtemps"
+     },
+     {
+      "hanzi": "哪吒",
+      "pinyin": "Nézhā",
+      "fr": "Nezha, héros enfant de la mythologie chinoise",
+      "mini": "Nezha, héros mythologique"
+     },
+     {
+      "hanzi": "叶公",
+      "pinyin": "Yè Gōng",
+      "fr": "seigneur Ye, du conte 叶公好龙",
+      "mini": "seigneur Ye (conte)"
+     },
+     {
+      "hanzi": "小绿",
+      "pinyin": "Xiǎo Lǜ",
+      "fr": "Petit Vert (personnage)",
+      "mini": "Petit Vert"
+     },
+     {
+      "hanzi": "画了",
+      "pinyin": "huà le",
+      "fr": "avoir peint / dessiné (画 peindre + 了 accompli)",
+      "mini": "avoir peint"
+     }
+    ]
+   },
+   {
+    "symbole": "◇",
+    "titre": "◇ Vocabulaire des histoires · 词汇 (ordre d'apparition)",
+    "entries": [
+     {
+      "hanzi": "传统",
+      "pinyin": "chuántǒng",
+      "fr": "la tradition",
+      "mini": "la tradition"
+     },
+     {
+      "hanzi": "特点",
+      "pinyin": "tèdiǎn",
+      "fr": "la caractéristique",
+      "mini": "la caractéristique"
+     },
+     {
+      "hanzi": "描写",
+      "pinyin": "miáoxiě",
+      "fr": "décrire",
+      "mini": "décrire"
+     },
+     {
+      "hanzi": "长江",
+      "pinyin": "Chángjiāng",
+      "fr": "le fleuve Yangtsé",
+      "mini": "le fleuve Yangtsé"
+     },
+     {
+      "hanzi": "皮肤",
+      "pinyin": "pífu",
+      "fr": "la peau",
+      "mini": "la peau"
+     },
+     {
+      "hanzi": "躺",
+      "pinyin": "tǎng",
+      "fr": "être couché",
+      "mini": "être couché"
+     },
+     {
+      "hanzi": "嘴巴",
+      "pinyin": "zuǐba",
+      "fr": "la bouche / la gueule",
+      "mini": "la bouche / la gueule"
+     },
+     {
+      "hanzi": "发现",
+      "pinyin": "fāxiàn",
+      "fr": "découvrir",
+      "mini": "découvrir"
+     },
+     {
+      "hanzi": "力量",
+      "pinyin": "lìliàng",
+      "fr": "la force",
+      "mini": "la force"
+     },
+     {
+      "hanzi": "亲戚",
+      "pinyin": "qīnqi",
+      "fr": "le cousin / la parenté",
+      "mini": "le cousin / la parenté"
+     },
+     {
+      "hanzi": "回答",
+      "pinyin": "huídá",
+      "fr": "répondre",
+      "mini": "répondre"
+     },
+     {
+      "hanzi": "名字",
+      "pinyin": "míngzi",
+      "fr": "le nom",
+      "mini": "le nom"
+     },
+     {
+      "hanzi": "挖掘",
+      "pinyin": "wājué",
+      "fr": "creuser, extraire",
+      "mini": "creuser, extraire"
+     },
+     {
+      "hanzi": "借",
+      "pinyin": "jiè",
+      "fr": "emprunter / prêter",
+      "mini": "emprunter / prêter"
+     },
+     {
+      "hanzi": "专家",
+      "pinyin": "zhuānjia",
+      "fr": "l'expert",
+      "mini": "l'expert"
+     },
+     {
+      "hanzi": "尾巴",
+      "pinyin": "wěiba",
+      "fr": "la queue",
+      "mini": "la queue"
+     },
+     {
+      "hanzi": "生肖",
+      "pinyin": "shēngxiào",
+      "fr": "le signe du zodiaque",
+      "mini": "le signe du zodiaque"
+     },
+     {
+      "hanzi": "唯一",
+      "pinyin": "wéiyī",
+      "fr": "unique",
+      "mini": "unique"
+     },
+     {
+      "hanzi": "出生",
+      "pinyin": "chūshēng",
+      "fr": "naître",
+      "mini": "naître"
+     },
+     {
+      "hanzi": "骄傲",
+      "pinyin": "jiāo'ào",
+      "fr": "fier / orgueilleux",
+      "mini": "fier / orgueilleux"
+     },
+     {
+      "hanzi": "叫做",
+      "pinyin": "jiàozuò",
+      "fr": "s'appeler",
+      "mini": "s'appeler"
+     },
+     {
+      "hanzi": "官员",
+      "pinyin": "guānyuán",
+      "fr": "le fonctionnaire",
+      "mini": "le fonctionnaire"
+     },
+     {
+      "hanzi": "随便",
+      "pinyin": "suíbiàn",
+      "fr": "n'importe comment",
+      "mini": "n'importe comment"
+     },
+     {
+      "hanzi": "标志",
+      "pinyin": "biāozhì",
+      "fr": "le symbole / l'emblème",
+      "mini": "le symbole / l'emblème"
+     },
+     {
+      "hanzi": "打雷",
+      "pinyin": "dǎléi",
+      "fr": "tonner (coup de tonnerre)",
+      "mini": "tonner (coup de tonnerre)"
+     },
+     {
+      "hanzi": "忽然",
+      "pinyin": "hūrán",
+      "fr": "soudain",
+      "mini": "soudain"
+     },
+     {
+      "hanzi": "不信",
+      "pinyin": "bú xìn",
+      "fr": "ne pas croire",
+      "mini": "ne pas croire"
+     },
+     {
+      "hanzi": "到处",
+      "pinyin": "dàochù",
+      "fr": "partout",
+      "mini": "partout"
+     },
+     {
+      "hanzi": "杯子",
+      "pinyin": "bēizi",
+      "fr": "la tasse / la coupe",
+      "mini": "la tasse / la coupe"
+     },
+     {
+      "hanzi": "拜访",
+      "pinyin": "bàifǎng",
+      "fr": "rendre visite",
+      "mini": "rendre visite"
+     },
+     {
+      "hanzi": "窗户",
+      "pinyin": "chuānghu",
+      "fr": "la fenêtre",
+      "mini": "la fenêtre"
+     },
+     {
+      "hanzi": "吓",
+      "pinyin": "xià",
+      "fr": "effrayer (吓得 = tellement effrayé que…)",
+      "mini": "effrayer (吓得 = tellement effrayé que…)"
+     },
+     {
+      "hanzi": "屠",
+      "pinyin": "tú",
+      "fr": "tuer / abattre",
+      "mini": "tuer / abattre"
+     },
+     {
+      "hanzi": "世界",
+      "pinyin": "shìjiè",
+      "fr": "le monde",
+      "mini": "le monde"
+     },
+     {
+      "hanzi": "用处",
+      "pinyin": "yòngchu",
+      "fr": "l'utilité",
+      "mini": "l'utilité"
+     },
+     {
+      "hanzi": "音乐",
+      "pinyin": "yīnyuè",
+      "fr": "la musique",
+      "mini": "la musique"
+     },
+     {
+      "hanzi": "背",
+      "pinyin": "bēi",
+      "fr": "porter (sur le dos)",
+      "mini": "porter (sur le dos)"
+     },
+     {
+      "hanzi": "远方",
+      "pinyin": "yuǎnfāng",
+      "fr": "au loin",
+      "mini": "au loin"
+     },
+     {
+      "hanzi": "望子成龙",
+      "pinyin": "wàng zǐ chéng lóng",
+      "fr": "Voir son fils devenir dragon",
+      "mini": "Voir son fils devenir dragon"
+     },
+     {
+      "hanzi": "意义",
+      "pinyin": "yìyì",
+      "fr": "le sens / la signification",
+      "mini": "le sens / la signification"
+     },
+     {
+      "hanzi": "水流",
+      "pinyin": "shuǐliú",
+      "fr": "le courant",
+      "mini": "le courant"
+     },
+     {
+      "hanzi": "掉",
+      "pinyin": "diào",
+      "fr": "tomber",
+      "mini": "tomber"
+     },
+     {
+      "hanzi": "努力",
+      "pinyin": "nǔlì",
+      "fr": "s'efforcer",
+      "mini": "s'efforcer"
+     },
+     {
+      "hanzi": "告状",
+      "pinyin": "gàozhuàng",
+      "fr": "porter plainte",
+      "mini": "porter plainte"
+     },
+     {
+      "hanzi": "怪",
+      "pinyin": "guài",
+      "fr": "en vouloir à / blâmer",
+      "mini": "en vouloir à / blâmer"
+     },
+     {
+      "hanzi": "天帝",
+      "pinyin": "tiāndì",
+      "fr": "l'Empereur du Ciel",
+      "mini": "l'Empereur du Ciel"
+     },
+     {
+      "hanzi": "先…再…",
+      "pinyin": "xiān... zài...",
+      "fr": "d'abord... ensuite...",
+      "mini": "d'abord... ensuite..."
+     },
+     {
+      "hanzi": "餐厅",
+      "pinyin": "cāntīng",
+      "fr": "restaurant",
+      "mini": "restaurant"
+     },
+     {
+      "hanzi": "厉害",
+      "pinyin": "lìhai",
+      "fr": "redoutable / costaud",
+      "mini": "redoutable / costaud"
+     },
+     {
+      "hanzi": "眼泪",
+      "pinyin": "yǎnlèi",
+      "fr": "les larmes",
+      "mini": "les larmes"
+     },
+     {
+      "hanzi": "需要",
+      "pinyin": "xūyào",
+      "fr": "avoir besoin de",
+      "mini": "avoir besoin de"
+     },
+     {
+      "hanzi": "错",
+      "pinyin": "cuò",
+      "fr": "faux / se tromper : 预报错了",
+      "mini": "faux / se tromper : 预报错了"
+     },
+     {
+      "hanzi": "天气预报",
+      "pinyin": "tiānqì yùbào",
+      "fr": "la météo",
+      "mini": "la météo"
+     },
+     {
+      "hanzi": "老话",
+      "pinyin": "lǎohuà",
+      "fr": "le vieux dicton",
+      "mini": "le vieux dicton"
+     },
+     {
+      "hanzi": "不舒服",
+      "pinyin": "bù shūfu",
+      "fr": "ne pas se sentir bien",
+      "mini": "ne pas se sentir bien"
+     },
+     {
+      "hanzi": "恭喜",
+      "pinyin": "gōngxǐ",
+      "fr": "félicitations",
+      "mini": "félicitations"
+     },
+     {
+      "hanzi": "鸟",
+      "pinyin": "niǎo",
+      "fr": "oiseau",
+      "mini": "oiseau"
+     },
+     {
+      "hanzi": "翅膀",
+      "pinyin": "chìbǎng",
+      "fr": "ailes",
+      "mini": "ailes"
+     },
+     {
+      "hanzi": "农民",
+      "pinyin": "nóng mín",
+      "fr": "paysans",
+      "mini": "paysans"
+     },
+     {
+      "hanzi": "云",
+      "pinyin": "yún",
+      "fr": "le nuage",
+      "mini": "le nuage"
+     },
+     {
+      "hanzi": "猜",
+      "pinyin": "cāi",
+      "fr": "deviner",
+      "mini": "deviner"
+     },
+     {
+      "hanzi": "谜",
+      "pinyin": "mí",
+      "fr": "devinette",
+      "mini": "devinette"
+     },
+     {
+      "hanzi": "字谜",
+      "pinyin": "zìmi",
+      "fr": "la charade (énigme de caractère)",
+      "mini": "la charade (énigme de caractère)"
+     },
+     {
+      "hanzi": "忙",
+      "pinyin": "máng",
+      "fr": "occupé",
+      "mini": "occupé"
+     },
+     {
+      "hanzi": "千万",
+      "pinyin": "qiánwàn",
+      "fr": "dix millions (7千万 = 70 M)",
+      "mini": "dix millions (7千万 = 70 M)"
+     },
+     {
+      "hanzi": "住",
+      "pinyin": "zhù",
+      "fr": "habiter",
+      "mini": "habiter"
+     },
+     {
+      "hanzi": "管",
+      "pinyin": "guǎn",
+      "fr": "gérer / s'occuper de",
+      "mini": "gérer / s'occuper de"
+     },
+     {
+      "hanzi": "看守",
+      "pinyin": "kànshǒu",
+      "fr": "monter la garde",
+      "mini": "monter la garde"
+     },
+     {
+      "hanzi": "救",
+      "pinyin": "jiù",
+      "fr": "sauver",
+      "mini": "sauver"
+     },
+     {
+      "hanzi": "感谢",
+      "pinyin": "gǎnxiè",
+      "fr": "remercier",
+      "mini": "remercier"
+     },
+     {
+      "hanzi": "稻子",
+      "pinyin": "dàozǐ",
+      "fr": "le riz (plant)",
+      "mini": "le riz (plant)"
+     },
+     {
+      "hanzi": "水果",
+      "pinyin": "shuǐguǒ",
+      "fr": "les fruits",
+      "mini": "les fruits"
+     },
+     {
+      "hanzi": "磕头",
+      "pinyin": "kētóu",
+      "fr": "se prosterner (kowtow)",
+      "mini": "se prosterner (kowtow)"
+     },
+     {
+      "hanzi": "喊",
+      "pinyin": "hǎn",
+      "fr": "crier",
+      "mini": "crier"
+     },
+     {
+      "hanzi": "遇见",
+      "pinyin": "yùjiàn",
+      "fr": "rencontrer",
+      "mini": "rencontrer"
+     },
+     {
+      "hanzi": "考试",
+      "pinyin": "kǎoshì",
+      "fr": "l'examen",
+      "mini": "l'examen"
+     },
+     {
+      "hanzi": "丢脸",
+      "pinyin": "diūliǎn",
+      "fr": "perdre la face",
+      "mini": "perdre la face"
+     },
+     {
+      "hanzi": "数学",
+      "pinyin": "shùxué",
+      "fr": "les mathématiques",
+      "mini": "les mathématiques"
+     },
+     {
+      "hanzi": "冰淇淋",
+      "pinyin": "bīngqílín",
+      "fr": "la glace (crème)",
+      "mini": "la glace (crème)"
+     },
+     {
+      "hanzi": "勇敢",
+      "pinyin": "yǒnggǎn",
+      "fr": "courageux",
+      "mini": "courageux"
+     },
+     {
+      "hanzi": "低下",
+      "pinyin": "dī xià",
+      "fr": "abaisser (la tête)",
+      "mini": "abaisser (la tête)"
+     },
+     {
+      "hanzi": "从此",
+      "pinyin": "cóngcǐ",
+      "fr": "dès lors",
+      "mini": "dès lors"
+     },
+     {
+      "hanzi": "僧繇",
+      "pinyin": "Sēng Yóu",
+      "fr": "Zhang Sengyou, peintre légendaire (张僧繇)",
+      "mini": "Zhang Sengyou, peintre légendaire"
+     },
+     {
+      "hanzi": "虾兵",
+      "pinyin": "xiā bīng",
+      "fr": "soldats-crevettes de l'armée du roi dragon",
+      "mini": "soldats-crevettes"
+     }
+    ]
+   }
+  ]
+ },
+ "zh_top": 500,
+ "rp_hanzi_pt": 16.0
+}
